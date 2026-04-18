@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews — ZoomFly</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.reviews-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; margin-top:3rem; }
+.summary-bar { display:grid; grid-template-columns:1fr 2fr; gap:4rem; align-items:center; background:var(--ink); border-radius:var(--radius); padding:3rem; margin-bottom:4rem; border:1px solid var(--border); }
+.big-score { text-align:center; }
+.big-score .num { font-family:'Playfair Display',serif; font-size:6rem; font-weight:900; color:var(--gold); line-height:1; }
+.big-score .stars { font-size:1.5rem; color:var(--gold); margin:0.3rem 0; }
+.big-score p { font-size:0.78rem; color:rgba(244,239,230,0.45); }
+.rating-bar { display:flex; align-items:center; gap:1rem; margin-bottom:0.7rem; }
+.rating-bar .label { font-size:0.8rem; color:rgba(244,239,230,0.6); width:45px; }
+.bar-track { flex:1; height:6px; background:rgba(244,239,230,0.1); border-radius:3px; overflow:hidden; }
+.bar-fill { height:100%; background:var(--gold); border-radius:3px; }
+.rating-bar .pct { font-size:0.78rem; color:rgba(244,239,230,0.45); width:35px; text-align:right; }
+@media(max-width:900px){.reviews-grid{grid-template-columns:1fr;}.summary-bar{grid-template-columns:1fr;gap:2rem;}}
+@media(min-width:600px) and (max-width:900px){.reviews-grid{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li><li><a href="packages.html">Packages</a></li>
+    <li><a href="destinations.html">Destinations</a></li><li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<nav class="nav-drawer"><a href="../index.html">Home</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div><div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / Reviews</div>
+    <h1>Traveller <em>Stories</em></h1>
+    <p>8,500+ travellers. 4.9 average rating. Real words from real people who trusted us with their most precious moments.</p>
+  </div>
+</div>
+
+<section style="padding:6rem 0;background:var(--warm);">
+  <div class="container">
+    <div class="summary-bar">
+      <div class="big-score">
+        <div class="num">4.9</div>
+        <div class="stars">★★★★★</div>
+        <p>Based on 8,500+ reviews</p>
+      </div>
+      <div>
+        <div class="rating-bar"><span class="label">5 ★</span><div class="bar-track"><div class="bar-fill" style="width:88%"></div></div><span class="pct">88%</span></div>
+        <div class="rating-bar"><span class="label">4 ★</span><div class="bar-track"><div class="bar-fill" style="width:9%"></div></div><span class="pct">9%</span></div>
+        <div class="rating-bar"><span class="label">3 ★</span><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span class="pct">2%</span></div>
+        <div class="rating-bar"><span class="label">2 ★</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span class="pct">1%</span></div>
+        <div class="rating-bar"><span class="label">1 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="pct">0%</span></div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">The Char Dham package was beyond our expectations. Every detail — hotels, transfers, meals — was perfectly arranged. We could focus entirely on our spiritual journey. Truly life-changing.</div><div class="testi-author"><div class="author-av">RK</div><div class="author-info"><strong>Ramesh Kulkarni</strong><span>Char Dham Yatra · Pune</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">Our Maldives honeymoon was absolutely magical. ZoomFly handled every tiny detail — the overwater villa, the beach dinner setup, even the sunset cruise. We didn't have to think about anything except enjoying ourselves.</div><div class="testi-author"><div class="author-av">PS</div><div class="author-info"><strong>Priya & Sahil</strong><span>Maldives Honeymoon · Delhi</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">Booked the Europe trip for our family of 6. The team was incredibly responsive and the itinerary balanced adult interests with activities the kids loved too. Already planning Southeast Asia with ZoomFly next!</div><div class="testi-author"><div class="author-av">AM</div><div class="author-info"><strong>Anita Mehta</strong><span>Europe Tour · Mumbai</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">The Leh–Ladakh bike expedition was the adventure of my life. Routes, permits, accommodations, medical kit — everything was pre-arranged perfectly. Our group had zero worries and 100% thrills.</div><div class="testi-author"><div class="author-av">VR</div><div class="author-info"><strong>Vikram Rathore</strong><span>Ladakh Expedition · Bangalore</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">We booked a group trip to Goa for 30 colleagues. ZoomFly managed everything — beach venue bookings, group activities, meals and transport. Corporate trip planning has never been this stress-free.</div><div class="testi-author"><div class="author-av">DK</div><div class="author-info"><strong>Deepa Krishnan</strong><span>Goa Group Trip · Hyderabad</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★☆</div><div class="testi-text">Kerala backwaters was breathtaking — the houseboat, the Ayurvedic massage, the food. One minor delay on Day 2 but the team resolved it immediately and compensated us. Overall a wonderful experience.</div><div class="testi-author"><div class="author-av">MG</div><div class="author-info"><strong>Mohit & Gauri</strong><span>Kerala Houseboat · Ahmedabad</span></div></div></div>
+    </div>
+
+    <div style="text-align:center;margin-top:4rem;">
+      <a href="contact.html" class="btn btn-gold">Share Your ZoomFly Story →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="../index.html" class="logo">Zoom<span>Fly</span></a><p>A dedicated travel company crafting meaningful journeys across India and the world.</p></div>
+    <div class="footer-col"><h4>Packages</h4><ul><li><a href="packages.html?type=devotional">Devotional</a></li><li><a href="packages.html?type=honeymoon">Honeymoon</a></li><li><a href="packages.html?type=adventure">Adventure</a></li><li><a href="packages.html?type=luxury">Luxury</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div class="footer-col"><h4>Policies</h4><ul><li><a href="terms.html">Terms & Conditions</a></li><li><a href="refund.html">Refund Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 ZoomFly.</span><span>Made with ❤️ for travellers</span></div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

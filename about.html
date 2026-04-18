@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="About ZoomFly — India's premium tour and travel company, built on a passion for authentic, curated travel experiences.">
+<title>About Us — ZoomFly</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; padding: 7rem 0; }
+.about-visual { position: relative; height: 500px; display: flex; align-items: center; justify-content: center; }
+.about-blob { position: absolute; inset: 0; border-radius: 40% 60% 60% 40%/50% 40% 60% 50%; background: linear-gradient(135deg, rgba(201,149,74,0.12), rgba(74,143,168,0.08)); animation: blob 9s ease-in-out infinite; }
+.about-blob2 { inset: 30px; border-radius: 60% 40% 40% 60%/40% 60% 40% 60%; background: linear-gradient(225deg, rgba(107,140,110,0.08), rgba(181,69,27,0.06)); animation-delay:-4.5s; }
+.about-center { position: relative; z-index: 2; text-align: center; padding: 2.5rem; background: rgba(244,239,230,0.5); border-radius: 8px; border: 1px solid rgba(201,149,74,0.2); backdrop-filter: blur(4px); }
+.about-center .big { font-family: 'Playfair Display', serif; font-size: 5rem; line-height: 1; color: var(--gold); font-weight: 900; }
+.about-center p { font-size: 0.88rem; color: var(--muted); margin-top: 0.5rem; }
+.values-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; padding: 4rem 0 7rem; }
+.value-card { padding: 2rem; border-radius: var(--radius); border: 1px solid rgba(201,149,74,0.18); text-align: center; transition: all 0.3s; }
+.value-card:hover { background: rgba(201,149,74,0.05); border-color: rgba(201,149,74,0.4); transform: translateY(-4px); }
+.value-card .ico { font-size: 2.5rem; margin-bottom: 1rem; }
+.value-card h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text); }
+.value-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
+.team-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; margin-top: 3rem; padding-bottom: 7rem; }
+.team-card { text-align: center; }
+.team-av { width: 90px; height: 90px; border-radius: 50%; background: linear-gradient(135deg, var(--gold), var(--rust)); display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 900; color: white; margin: 0 auto 1rem; font-family: 'Playfair Display', serif; }
+.team-card h4 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--text); }
+.team-card span { font-size: 0.78rem; color: var(--muted); }
+.milestone-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; padding: 5rem 0; border-top: 1px solid rgba(201,149,74,0.15); border-bottom: 1px solid rgba(201,149,74,0.15); margin: 0; text-align: center; }
+.milestone h3 { font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 900; color: var(--gold); margin-bottom: 0.3rem; }
+.milestone p { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+@media(max-width:900px) { .about-grid{grid-template-columns:1fr;gap:3rem;padding:5rem 0 3rem;} .about-visual{height:300px;} .values-grid{grid-template-columns:1fr;} .team-grid{grid-template-columns:1fr 1fr;} .milestone-row{grid-template-columns:1fr 1fr;} }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="packages.html">Packages</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<nav class="nav-drawer">
+  <a href="../index.html">Home</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div><div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / About</div>
+    <h1>Our <em>Story</em></h1>
+    <p>ZoomFly was born from a single belief: that travel should be transformative, not transactional. Every journey we plan carries that conviction.</p>
+  </div>
+</div>
+
+<section style="background:var(--warm);">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-blob"></div><div class="about-blob about-blob2"></div>
+        <div class="about-center">
+          <div class="big">10+</div>
+          <p>Years crafting<br>extraordinary journeys</p>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow">Who We Are</div>
+        <h2 class="section-title">More Than a <em>Travel Agency</em></h2>
+        <p style="margin-top:1.2rem;line-height:1.8;color:var(--muted);font-size:0.95rem;">ZoomFly was founded with a simple mission: to make exceptional travel accessible. We grew from a small team of passionate travellers into one of India's most trusted boutique travel companies — because we refuse to compromise on the details that matter most.</p>
+        <p style="margin-top:1rem;line-height:1.8;color:var(--muted);font-size:0.95rem;">We believe every journey should leave you changed. Whether it's watching the Ganga Aarti at dusk in Varanasi, trekking to Kedarnath at sunrise, or sipping wine in a Parisian café — the memories we help you create are ones you'll carry for life.</p>
+        <p style="margin-top:1rem;line-height:1.8;color:var(--muted);font-size:0.95rem;">Our team of 50+ travel experts, each specialists in their region, work tirelessly to ensure every itinerary is personalised, every hotel is vetted and every moment is worth it.</p>
+        <div style="margin-top:2rem;"><a href="contact.html" class="btn btn-gold">Plan Your Journey →</a></div>
+      </div>
+    </div>
+
+    <div class="milestone-row">
+      <div class="milestone"><h3 data-count="8500" data-suffix="+">0</h3><p>Happy Travellers</p></div>
+      <div class="milestone"><h3 data-count="120" data-suffix="+">0</h3><p>Destinations</p></div>
+      <div class="milestone"><h3 data-count="10" data-suffix="+">0</h3><p>Years of Experience</p></div>
+      <div class="milestone"><h3 data-count="4.9" data-suffix="★">0</h3><p>Average Rating</p></div>
+    </div>
+
+    <div style="padding-top:6rem;">
+      <div class="eyebrow">Our Values</div>
+      <h2 class="section-title">What We Stand <em>For</em></h2>
+      <div class="values-grid">
+        <div class="value-card"><div class="ico">🎯</div><h3>Authenticity</h3><p>Every itinerary is designed from scratch. We never copy templates or recycle packages — your journey is unique.</p></div>
+        <div class="value-card"><div class="ico">💎</div><h3>Quality Without Compromise</h3><p>From the hotel pillows to the tour guide, every element is personally vetted by our team of travel experts.</p></div>
+        <div class="value-card"><div class="ico">🤝</div><h3>Honest Relationships</h3><p>No hidden costs, no misleading promises. We tell you exactly what you're getting and we deliver on it.</p></div>
+        <div class="value-card"><div class="ico">🌍</div><h3>Responsible Travel</h3><p>We partner with local guides, eco-certified properties and community initiatives that give back to the places we visit.</p></div>
+        <div class="value-card"><div class="ico">📞</div><h3>Always There</h3><p>Our support doesn't end when you board the flight. A ZoomFly expert is available 24/7 throughout every trip.</p></div>
+        <div class="value-card"><div class="ico">✨</div><h3>Exceeding Expectations</h3><p>We don't settle for "good". Every review we've ever received that said "beyond what we expected" is our north star.</p></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="eyebrow">The Team</div>
+      <h2 class="section-title">Faces Behind <em>Your Journey</em></h2>
+      <div class="team-grid">
+        <div class="team-card"><div class="team-av">AK</div><h4>Arjun Kapoor</h4><span>Founder & CEO</span></div>
+        <div class="team-card"><div class="team-av" style="background:linear-gradient(135deg,#4a8fa6,#2a5f7a);">PM</div><h4>Priya Menon</h4><span>Head of Packages</span></div>
+        <div class="team-card"><div class="team-av" style="background:linear-gradient(135deg,#688c6a,#3a5f3c);">RS</div><h4>Rohan Sharma</h4><span>International Tours Lead</span></div>
+        <div class="team-card"><div class="team-av" style="background:linear-gradient(135deg,#9b6020,#6a4010);">NV</div><h4>Nisha Verma</h4><span>Customer Experience</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--ink);padding:6rem 0;text-align:center;">
+  <div class="container">
+    <div class="eyebrow" style="justify-content:center;color:var(--gold-lt);">Join 8,500+ Happy Travellers</div>
+    <h2 class="section-title light" style="margin-bottom:1.2rem;">Ready to Make <em>Memories?</em></h2>
+    <p style="color:rgba(244,239,230,0.48);max-width:400px;margin:0 auto 2rem;line-height:1.7;">Talk to our experts today and let's design the journey of your lifetime — together.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-gold">Start Planning →</a>
+      <a href="packages.html" class="btn btn-outline-light">Browse Packages</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="../index.html" class="logo">Zoom<span>Fly</span></a><p>A dedicated travel company crafting meaningful journeys across India and the world.</p></div>
+    <div class="footer-col"><h4>Packages</h4><ul><li><a href="packages.html?type=devotional">Devotional</a></li><li><a href="packages.html?type=honeymoon">Honeymoon</a></li><li><a href="packages.html?type=adventure">Adventure</a></li><li><a href="packages.html?type=luxury">Luxury</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Policies</h4><ul><li><a href="terms.html">Terms & Conditions</a></li><li><a href="refund.html">Refund Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 ZoomFly.</span><span>Made with ❤️ for travellers</span></div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

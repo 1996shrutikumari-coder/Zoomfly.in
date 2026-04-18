@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — ZoomFly</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.blog-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+.blog-card { background:#fff; border-radius:var(--radius); overflow:hidden; border:1px solid rgba(201,149,74,0.12); transition:all 0.3s var(--ease); cursor:pointer; }
+.blog-card:hover { border-color:rgba(201,149,74,0.4); transform:translateY(-5px); box-shadow:0 14px 44px rgba(0,0,0,0.08); }
+.blog-thumb { height:190px; position:relative; overflow:hidden; }
+.blog-bg { position:absolute; inset:0; background-size:cover; background-position:center; transition:transform 0.5s var(--ease); }
+.blog-card:hover .blog-bg { transform:scale(1.07); }
+.blog-cat { position:absolute; top:1rem; left:1rem; background:var(--gold); color:var(--ink); font-size:0.6rem; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; padding:0.22rem 0.6rem; border-radius:2px; }
+.blog-body { padding:1.5rem; }
+.blog-meta { font-size:0.72rem; color:var(--muted); margin-bottom:0.7rem; display:flex; gap:1rem; }
+.blog-title { font-family:'Playfair Display',serif; font-size:1.1rem; font-weight:700; color:var(--text); line-height:1.35; margin-bottom:0.6rem; }
+.blog-excerpt { font-size:0.8rem; color:var(--muted); line-height:1.65; margin-bottom:1rem; }
+.blog-read { font-size:0.75rem; font-weight:700; color:var(--gold-dk); letter-spacing:0.06em; text-transform:uppercase; display:flex; align-items:center; gap:0.3rem; transition:gap 0.2s; }
+.blog-card:hover .blog-read { gap:0.7rem; }
+@media(max-width:900px){.blog-grid{grid-template-columns:1fr;}}
+@media(min-width:600px) and (max-width:900px){.blog-grid{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li><li><a href="packages.html">Packages</a></li>
+    <li><a href="destinations.html">Destinations</a></li><li><a href="about.html">About</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li><li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<nav class="nav-drawer"><a href="../index.html">Home</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div><div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / Blog</div>
+    <h1>Travel <em>Stories</em></h1>
+    <p>Guides, tips and inspiration from our travellers and experts — to help you discover the world more deeply.</p>
+  </div>
+</div>
+
+<section style="padding:6rem 0;background:var(--warm);">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-tag active" data-filter="all">All Posts</button>
+      <button class="filter-tag" data-filter="tips">Travel Tips</button>
+      <button class="filter-tag" data-filter="india">India</button>
+      <button class="filter-tag" data-filter="international">International</button>
+      <button class="filter-tag" data-filter="spiritual">Spiritual</button>
+      <button class="filter-tag" data-filter="honeymoon">Honeymoon</button>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card" data-category="spiritual">
+        <div class="blog-thumb"><div class="blog-bg bg-devo"></div><div class="blog-cat">Spiritual</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 March 2026</span><span>⏱ 6 min read</span></div>
+          <div class="blog-title">The Complete Guide to Char Dham Yatra: Everything You Must Know Before You Go</div>
+          <div class="blog-excerpt">From the best season to visit Kedarnath to the permits required for Badrinath — our definitive guide to India's most sacred pilgrimage circuit.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+      <div class="blog-card" data-category="honeymoon">
+        <div class="blog-thumb"><div class="blog-bg bg-honey"></div><div class="blog-cat">Honeymoon</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 February 2026</span><span>⏱ 5 min read</span></div>
+          <div class="blog-title">Maldives vs Bali: Which is the Better Honeymoon Destination for Indian Couples?</div>
+          <div class="blog-excerpt">Budget, visa, experience, food — we break down both islands honestly so you can pick the one that's right for your love story.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+      <div class="blog-card" data-category="india">
+        <div class="blog-thumb"><div class="blog-bg bg-adv"></div><div class="blog-cat">India</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 January 2026</span><span>⏱ 8 min read</span></div>
+          <div class="blog-title">Leh–Ladakh on a Motorcycle: The Honest Rider's Guide for First-Timers</div>
+          <div class="blog-excerpt">Altitude sickness, route options, best season, gear checklist and permits — everything a first-time rider needs to conquer the Himalayas safely.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+      <div class="blog-card" data-category="tips">
+        <div class="blog-thumb"><div class="blog-bg bg-wknd"></div><div class="blog-cat">Travel Tips</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 December 2025</span><span>⏱ 4 min read</span></div>
+          <div class="blog-title">10 Weekend Getaways from Delhi You Can Actually Do in 2.5 Days</div>
+          <div class="blog-excerpt">Rishikesh, Lansdowne, Sariska, Neemrana — ranked and reviewed for distance, experience and value for money by our Delhi-based team.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+      <div class="blog-card" data-category="international">
+        <div class="blog-thumb"><div class="blog-bg bg-intl"></div><div class="blog-cat">International</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 November 2025</span><span>⏱ 7 min read</span></div>
+          <div class="blog-title">First Time in Europe? Here's the Itinerary Indian Travellers Love Most</div>
+          <div class="blog-excerpt">Paris, Zurich, Rome and what to skip. Our expert-tested 12-day Europe route for first-timers — including the best budget tips for Indian passport holders.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+      <div class="blog-card" data-category="india">
+        <div class="blog-thumb"><div class="blog-bg bg-pkg6"></div><div class="blog-cat">India</div></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 October 2025</span><span>⏱ 5 min read</span></div>
+          <div class="blog-title">Kerala Backwaters: Houseboat vs Resort — Which Should You Choose?</div>
+          <div class="blog-excerpt">Both are magical. But depending on your travel style, budget and who you're travelling with, one will suit you far better. Here's how to decide.</div>
+          <div class="blog-read">Read Article →</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="../index.html" class="logo">Zoom<span>Fly</span></a><p>A dedicated travel company crafting meaningful journeys across India and the world.</p></div>
+    <div class="footer-col"><h4>Packages</h4><ul><li><a href="packages.html?type=devotional">Devotional</a></li><li><a href="packages.html?type=honeymoon">Honeymoon</a></li><li><a href="packages.html?type=adventure">Adventure</a></li><li><a href="packages.html?type=luxury">Luxury</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div class="footer-col"><h4>Policies</h4><ul><li><a href="terms.html">Terms & Conditions</a></li><li><a href="refund.html">Refund Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 ZoomFly.</span><span>Made with ❤️ for travellers</span></div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

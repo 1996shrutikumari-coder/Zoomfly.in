@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore ZoomFly destinations — from the Himalayas to Maldives, Rajasthan to Europe.">
+<title>Destinations — ZoomFly</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.dest-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; margin-top:2.5rem; }
+.dest-card { position:relative; border-radius:var(--radius); overflow:hidden; aspect-ratio:4/3; cursor:pointer; transition:transform 0.35s var(--ease); }
+.dest-card:hover { transform:scale(1.025); }
+.dest-card.tall { aspect-ratio:unset; grid-row:span 2; }
+.dest-bg { position:absolute; inset:0; background-size:cover; background-position:center; transition:transform 0.5s var(--ease); }
+.dest-card:hover .dest-bg { transform:scale(1.08); }
+.dest-overlay { position:absolute; inset:0; background:linear-gradient(160deg,transparent 30%,rgba(9,9,14,0.85) 100%); }
+.dest-content { position:absolute; bottom:0; left:0; right:0; padding:1.5rem; }
+.dest-badge { display:inline-block; background:rgba(201,149,74,0.88); color:var(--ink); font-size:0.6rem; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; padding:0.22rem 0.58rem; border-radius:2px; margin-bottom:0.4rem; }
+.dest-name { font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:700; color:var(--cream); line-height:1.2; }
+.dest-sub { font-size:0.75rem; color:rgba(244,239,230,0.6); margin-top:0.25rem; }
+@media(max-width:900px){.dest-grid{grid-template-columns:1fr 1fr;} .dest-card.tall{grid-row:unset;aspect-ratio:4/3;}}
+@media(max-width:600px){.dest-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li><li><a href="packages.html">Packages</a></li>
+    <li><a href="destinations.html" class="active">Destinations</a></li><li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<nav class="nav-drawer"><a href="../index.html">Home</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div><div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / Destinations</div>
+    <h1>Explore <em>Destinations</em></h1>
+    <p>From the sacred ghats of Varanasi to the azure lagoons of Maldives — 120+ destinations, one trusted partner.</p>
+  </div>
+</div>
+
+<section style="padding:6rem 0;background:var(--warm);">
+  <div class="container">
+    <div>
+      <div class="eyebrow">India</div>
+      <h2 class="section-title">Incredible <em>India</em></h2>
+    </div>
+    <div class="dest-grid">
+      <div class="dest-card tall"><div class="dest-bg bg-devo"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Spiritual</div><div class="dest-name">Varanasi & the Ganga</div><div class="dest-sub">Uttar Pradesh · From ₹12,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-adv"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Himalayan</div><div class="dest-name">Leh–Ladakh</div><div class="dest-sub">J&K · From ₹32,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-wknd"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Heritage</div><div class="dest-name">Jaipur & Rajasthan</div><div class="dest-sub">Rajasthan · From ₹14,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-pkg6"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Tropical</div><div class="dest-name">Kerala Backwaters</div><div class="dest-sub">Kerala · From ₹18,499</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-dom"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Hills</div><div class="dest-name">Darjeeling & Sikkim</div><div class="dest-sub">West Bengal · From ₹18,999</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:6rem 0;background:var(--ink);">
+  <div class="container">
+    <div>
+      <div class="eyebrow" style="color:var(--gold-lt);">International</div>
+      <h2 class="section-title light">The <em>World</em> Awaits</h2>
+    </div>
+    <div class="dest-grid" style="margin-top:2.5rem;">
+      <div class="dest-card"><div class="dest-bg bg-honey"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Island</div><div class="dest-name">Maldives</div><div class="dest-sub">Indian Ocean · From ₹65,999</div></div></div>
+      <div class="dest-card tall"><div class="dest-bg bg-intl"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Europe</div><div class="dest-name">Paris, Zurich & Rome</div><div class="dest-sub">12 Days · From ₹1,45,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-pkg2"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Southeast Asia</div><div class="dest-name">Bali, Indonesia</div><div class="dest-sub">Indonesia · From ₹45,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-pkg3"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Southeast Asia</div><div class="dest-name">Bangkok & Phuket</div><div class="dest-sub">Thailand · From ₹42,999</div></div></div>
+      <div class="dest-card"><div class="dest-bg bg-lux"></div><div class="dest-overlay"></div><div class="dest-content"><div class="dest-badge">Middle East</div><div class="dest-name">Dubai & Abu Dhabi</div><div class="dest-sub">UAE · From ₹55,999</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--gold);padding:5rem 0;text-align:center;">
+  <div class="container">
+    <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--ink);margin-bottom:1rem;">Don't See Your Dream Destination?</h2>
+    <p style="color:rgba(9,9,14,0.6);max-width:420px;margin:0 auto 2rem;line-height:1.7;">We cover 120+ destinations worldwide. Tell us where you want to go and we'll make it happen.</p>
+    <a href="contact.html" class="btn" style="background:var(--ink);color:var(--cream);">Request a Custom Destination →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="../index.html" class="logo">Zoom<span>Fly</span></a><p>A dedicated travel company crafting meaningful journeys across India and the world.</p></div>
+    <div class="footer-col"><h4>Packages</h4><ul><li><a href="packages.html?type=devotional">Devotional</a></li><li><a href="packages.html?type=honeymoon">Honeymoon</a></li><li><a href="packages.html?type=adventure">Adventure</a></li><li><a href="packages.html?type=luxury">Luxury</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div class="footer-col"><h4>Policies</h4><ul><li><a href="terms.html">Terms & Conditions</a></li><li><a href="refund.html">Refund Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 ZoomFly.</span><span>Made with ❤️ for travellers</span></div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

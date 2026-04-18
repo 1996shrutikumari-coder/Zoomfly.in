@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Browse all ZoomFly tour packages — Devotional, Honeymoon, Adventure, Luxury, International, Weekend, Group and Domestic tours.">
+<title>Packages — ZoomFly</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.pkgs-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+.pkg-card { background: rgba(244,239,230,0.04); }
+.pkg-name { color: var(--text); }
+.pkg-meta { color: var(--muted); }
+.pkg-desc { color: var(--muted); }
+.pkg-price { color: var(--gold-dk); }
+/* On light background adjust pkg-card */
+.pkg-card.light { background: #fff; border-color: rgba(38,31,24,0.1); }
+.pkg-card.light:hover { border-color: rgba(201,149,74,0.45); }
+.pkg-card.light .pkg-name { color: var(--text); }
+.pkg-card.light .pkg-meta { color: var(--muted); }
+.pkg-card.light .pkg-desc { color: var(--muted); }
+.pkg-card.light .pkg-btn { border-color: rgba(201,149,74,0.35); color: var(--gold-dk); }
+.pkg-card.light .pkg-btn:hover { background: var(--gold); color: var(--ink); }
+.pkg-card.light .pkg-footer { border-color: rgba(38,31,24,0.09); }
+.pkg-section { padding: 5rem 0; }
+@media (max-width: 900px) { .pkgs-grid { grid-template-columns: 1fr; } }
+@media (min-width: 600px) and (max-width: 900px) { .pkgs-grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="packages.html" class="active">Packages</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<nav class="nav-drawer">
+  <a href="../index.html">Home</a>
+  <a href="packages.html">Packages</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="about.html">About</a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / Packages</div>
+    <h1>Our <em>Packages</em></h1>
+    <p>From sacred pilgrimages to sun-soaked honeymoons — explore 150+ curated packages built around what you love most.</p>
+  </div>
+</div>
+
+<!-- PACKAGES -->
+<section class="pkg-section" style="background:var(--warm);">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-tag active" data-filter="all">All</button>
+      <button class="filter-tag" data-filter="devotional">🛕 Devotional</button>
+      <button class="filter-tag" data-filter="honeymoon">💍 Honeymoon</button>
+      <button class="filter-tag" data-filter="adventure">🏔 Adventure</button>
+      <button class="filter-tag" data-filter="luxury">👑 Luxury</button>
+      <button class="filter-tag" data-filter="international">🌏 International</button>
+      <button class="filter-tag" data-filter="weekend">🎒 Weekend</button>
+      <button class="filter-tag" data-filter="group">👨‍👩‍👧 Group</button>
+      <button class="filter-tag" data-filter="domestic">🇮🇳 Domestic</button>
+    </div>
+    <div class="pkgs-grid">
+
+      <!-- DEVOTIONAL -->
+      <div class="pkg-card light" data-category="devotional">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-devo" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🛕</div><div class="pkg-badge">Best Seller</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Uttarakhand</span><span>📅 7 Days</span></div>
+          <div class="pkg-name">Char Dham Yatra — Himalayan Circuit</div>
+          <div class="pkg-desc">Yamunotri · Gangotri · Kedarnath · Badrinath. A complete spiritual pilgrimage through the four sacred abodes of Hinduism.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹28,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="devotional">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-devo" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🕉</div><div class="pkg-badge">Devotional</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Varanasi + Prayagraj</span><span>📅 5 Days</span></div>
+          <div class="pkg-name">Kashi Vishwanath & Ganga Aarti Pilgrimage</div>
+          <div class="pkg-desc">Stay on the ghats of the Ganga, witness the Maha Aarti at Dashashwamedh Ghat and seek blessings at the holiest temple in Hinduism.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹14,499 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="devotional">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-devo" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🙏</div><div class="pkg-badge">Devotional</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.7</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Tirupati + Shirdi</span><span>📅 6 Days</span></div>
+          <div class="pkg-name">South India Darshan — Tirupati to Shirdi</div>
+          <div class="pkg-desc">A comprehensive devotional circuit covering Tirumala Venkateswara, Sai Baba Shrine and other sacred sites across peninsular India.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹18,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- HONEYMOON -->
+      <div class="pkg-card light" data-category="honeymoon">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-honey" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌴</div><div class="pkg-badge">Top Pick</div><div class="pkg-rating" style="color:#ffd55a;">★ 5.0</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Maldives</span><span>📅 5 Nights</span><span>👥 Couples</span></div>
+          <div class="pkg-name">Maldives Overwater Villa Romance</div>
+          <div class="pkg-desc">Private overwater villa, sunset cruises, candlelit dinners on the beach and a private Jacuzzi with ocean views.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹89,999 <sub>/couple</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="honeymoon">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-honey" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌸</div><div class="pkg-badge">Honeymoon</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Shimla + Manali</span><span>📅 7 Days</span><span>👥 Couples</span></div>
+          <div class="pkg-name">Himalayan Honeymoon — Snow, Romance & Hills</div>
+          <div class="pkg-desc">Cosy mountain cottages, snowfall views, candlelit dinners and private valley treks in the heart of the Himalayas.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹32,500 <sub>/couple</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="honeymoon">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-honey" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌺</div><div class="pkg-badge">Honeymoon</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Bali, Indonesia</span><span>📅 6 Nights</span><span>👥 Couples</span></div>
+          <div class="pkg-name">Bali Honeymoon — Temples, Terraces & Sunsets</div>
+          <div class="pkg-desc">Ubud rice terrace walks, Uluwatu temple sunset, luxury villa stays and traditional Balinese spa rituals.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹74,999 <sub>/couple</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- ADVENTURE -->
+      <div class="pkg-card light" data-category="adventure">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-adv" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🏔</div><div class="pkg-badge">Adventure</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Leh–Ladakh</span><span>📅 8 Days</span></div>
+          <div class="pkg-name">Leh–Ladakh Bike Expedition & High Passes</div>
+          <div class="pkg-desc">Conquer Khardung La, Pangong Tso and Nubra Valley on this epic high-altitude motorcycle adventure across the roof of the world.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹38,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="adventure">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-adv" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🦁</div><div class="pkg-badge">Wildlife</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Jim Corbett</span><span>📅 4 Days</span></div>
+          <div class="pkg-name">Wildlife Safari & Forest Lodge Retreat</div>
+          <div class="pkg-desc">Morning jeep safaris, naturalist walks, birdwatching and firelit evenings in a luxury forest lodge. India's wild heart.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹18,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="adventure">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-adv" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🚣</div><div class="pkg-badge">Thrill</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Rishikesh</span><span>📅 3 Days</span></div>
+          <div class="pkg-name">Rishikesh River Rafting & Camping Festival</div>
+          <div class="pkg-desc">Grade IV rapids, bungee jumping, cliff jumping and beachside camping under the stars on the banks of the Ganga.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹9,499 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- LUXURY -->
+      <div class="pkg-card light" data-category="luxury">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-lux" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌿</div><div class="pkg-badge">Luxury</div><div class="pkg-rating" style="color:#ffd55a;">★ 5.0</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Kerala</span><span>📅 6 Days</span></div>
+          <div class="pkg-name">Kerala Backwaters — Luxury Houseboat Cruise</div>
+          <div class="pkg-desc">Premium air-conditioned houseboats, Ayurvedic spa rituals, fresh Kerala cuisine and tranquillity on the Alleppey canals.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹42,500 <sub>/couple</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="luxury">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-lux" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🏰</div><div class="pkg-badge">Royal</div><div class="pkg-rating" style="color:#ffd55a;">★ 5.0</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Rajasthan</span><span>📅 8 Days</span></div>
+          <div class="pkg-name">Royal Rajasthan — Palace Hotels & Heritage</div>
+          <div class="pkg-desc">Stay in converted maharaja palaces, private elephant rides, candlelit heritage dinners and hot air balloon rides at sunrise over forts.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹1,25,000 <sub>/couple</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- INTERNATIONAL -->
+      <div class="pkg-card light" data-category="international">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-intl" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🏛</div><div class="pkg-badge">International</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Europe</span><span>📅 12 Days</span></div>
+          <div class="pkg-name">Grand European: Paris · Zurich · Rome</div>
+          <div class="pkg-desc">3 iconic capitals, luxury coaches, 4-star hotels and guided city tours. The classic European dream, delivered.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹1,45,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="international">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-intl" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🗼</div><div class="pkg-badge">International</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.7</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Thailand</span><span>📅 7 Days</span></div>
+          <div class="pkg-name">Bangkok + Phuket — Temples & Beaches</div>
+          <div class="pkg-desc">Grand Palace and Wat Pho by day, beach clubs at Patong by evening. The perfect blend of culture and coastal paradise.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹52,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- WEEKEND -->
+      <div class="pkg-card light" data-category="weekend">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-wknd" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🏜</div><div class="pkg-badge">Weekend</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.7</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Jaisalmer</span><span>📅 3 Days</span></div>
+          <div class="pkg-name">Jaisalmer Desert Dunes & Heritage Weekend</div>
+          <div class="pkg-desc">Camel safaris, dune sunsets, cultural folk performances and haveli stays in Rajasthan's golden city.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹12,499 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="weekend">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-wknd" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌄</div><div class="pkg-badge">Weekend</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Coorg, Karnataka</span><span>📅 3 Days</span></div>
+          <div class="pkg-name">Coorg Coffee Estate & Jungle Escape</div>
+          <div class="pkg-desc">Wake up in a colonial coffee estate bungalow, spice plantation walks, waterfall hikes and plantation-fresh breakfasts.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹10,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- GROUP -->
+      <div class="pkg-card light" data-category="group">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-grp" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🎉</div><div class="pkg-badge">Group</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Goa</span><span>📅 5 Days</span><span>👥 15–50 pax</span></div>
+          <div class="pkg-name">Goa Group Getaway — Beaches, Forts & Nightlife</div>
+          <div class="pkg-desc">Custom group packages with private beach venue bookings, boat parties, fort tours and group activities for corporate and friends.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹18,000 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+      <!-- DOMESTIC -->
+      <div class="pkg-card light" data-category="domestic">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-dom" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🌄</div><div class="pkg-badge">Domestic</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.7</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Darjeeling + Sikkim</span><span>📅 7 Days</span></div>
+          <div class="pkg-name">Darjeeling Tea Hills & Sikkim Valley Circuit</div>
+          <div class="pkg-desc">Toy train rides, tea estate tours, Rumtek Monastery visits and breathtaking views of Kanchenjunga from a misty hillside bungalow.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹22,499 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card light" data-category="domestic">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-dom" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;opacity:0.3">🐘</div><div class="pkg-badge">Domestic</div><div class="pkg-rating" style="color:#ffd55a;">★ 4.6</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Madhya Pradesh</span><span>📅 6 Days</span></div>
+          <div class="pkg-name">Madhya Pradesh Heritage Trail — Khajuraho to Orchha</div>
+          <div class="pkg-desc">UNESCO World Heritage temples, royal cenotaphs, boat rides on the Betwa river and tiger spotting in Panna National Park.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹19,999 <sub>/person</sub></div><a href="contact.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section style="background:var(--ink);padding:5rem 0;text-align:center;">
+  <div class="container">
+    <div class="eyebrow" style="justify-content:center;color:var(--gold-lt);">Can't Find What You're Looking For?</div>
+    <h2 class="section-title light" style="margin-bottom:1rem;">We Build <em>Custom Packages</em></h2>
+    <p style="color:rgba(244,239,230,0.48);max-width:400px;margin:0 auto 2rem;line-height:1.7;">Tell us your destination, budget and dates. We'll design a package from scratch — just for you.</p>
+    <a href="contact.html" class="btn btn-gold">Get a Custom Quote →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="../index.html" class="logo">Zoom<span>Fly</span></a><p>A dedicated travel company crafting meaningful journeys across India and the world — with heart, honesty and exceptional service.</p></div>
+    <div class="footer-col"><h4>Packages</h4><ul><li><a href="packages.html?type=devotional">Devotional</a></li><li><a href="packages.html?type=honeymoon">Honeymoon</a></li><li><a href="packages.html?type=adventure">Adventure</a></li><li><a href="packages.html?type=luxury">Luxury</a></li><li><a href="packages.html?type=international">International</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Policies</h4><ul><li><a href="terms.html">Terms & Conditions</a></li><li><a href="refund.html">Refund Policy</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 ZoomFly.</span><span>Made with ❤️ for travellers</span></div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
