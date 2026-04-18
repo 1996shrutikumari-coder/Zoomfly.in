@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "**/*.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/packages", "dest": "/pages/packages.html" },
+    { "src": "/destinations", "dest": "/pages/destinations.html" },
+    { "src": "/about", "dest": "/pages/about.html" },
+    { "src": "/contact", "dest": "/pages/contact.html" },
+    { "src": "/blog", "dest": "/pages/blog.html" },
+    { "src": "/reviews", "dest": "/pages/reviews.html" },
+    { "src": "/faq", "dest": "/pages/faq.html" },
+    { "src": "/terms", "dest": "/pages/terms.html" },
+    { "src": "/refund", "dest": "/pages/refund.html" },
+    { "src": "/privacy", "dest": "/pages/privacy.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

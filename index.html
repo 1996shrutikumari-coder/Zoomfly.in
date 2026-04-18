@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZoomFly — India's premium tour and travel company. Curated packages for pilgrimages, honeymoons, adventure, luxury, international tours and more.">
+<title>ZoomFly — Journeys Beyond Ordinary</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* ── HOME-SPECIFIC STYLES ── */
+.hero {
+  position: relative; min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center;
+  background: var(--ink); overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 40%, rgba(74,143,168,0.17) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 20% 80%, rgba(107,140,110,0.1) 0%, transparent 55%),
+    radial-gradient(ellipse 45% 45% at 85% 85%, rgba(201,149,74,0.13) 0%, transparent 55%);
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(201,149,74,0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,149,74,0.055) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 9rem 4rem 5rem;
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center; gap: 5rem;
+}
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 0.9rem;
+  margin-bottom: 1.6rem;
+  font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); font-weight: 700;
+}
+.hero-eyebrow::after { content: ''; flex: 1; max-width: 55px; height: 1px; background: var(--gold); opacity: 0.5; }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3.8rem, 6.5vw, 6.5rem);
+  font-weight: 900; line-height: 0.93;
+  color: var(--cream); letter-spacing: -0.025em;
+  margin-bottom: 1.6rem;
+}
+.hero h1 em { font-style: italic; color: var(--gold-lt); display: block; }
+.hero-sub { font-size: 1.05rem; color: rgba(244,239,230,0.55); line-height: 1.75; max-width: 420px; margin-bottom: 2.8rem; font-weight: 300; }
+.hero-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.stat-card.feat {
+  grid-column: span 2;
+  background: rgba(201,149,74,0.1);
+  border-color: rgba(201,149,74,0.38);
+  display: flex; align-items: center; gap: 1.4rem;
+}
+.stat-icon { width: 50px; height: 50px; border-radius: 50%; background: rgba(201,149,74,0.18); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+
+/* Search */
+.search-section { background: var(--ink); padding: 0 4rem 5rem; }
+.search-wrap { max-width: 1200px; margin: 0 auto; }
+.search-bar {
+  background: rgba(244,239,230,0.05);
+  border: 1px solid rgba(201,149,74,0.3);
+  border-radius: var(--radius); padding: 1.4rem 1.8rem;
+  display: grid; grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 0; align-items: center;
+}
+.sf { padding: 0.7rem 1.2rem; border-right: 1px solid rgba(201,149,74,0.18); }
+.sf:last-of-type { border-right: none; }
+.sf label { display: block; font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; font-weight: 700; }
+.sf select, .sf input { background: none; border: none; color: var(--cream); font-family: 'DM Sans', sans-serif; font-size: 0.94rem; width: 100%; outline: none; }
+.sf select option { background: var(--ink-soft); }
+.search-btn-go { background: var(--gold); border: none; color: var(--ink); padding: 1rem 1.6rem; font-size: 1.2rem; cursor: pointer; border-radius: var(--radius); margin-left: 1rem; transition: all 0.2s; }
+.search-btn-go:hover { background: var(--gold-lt); transform: scale(1.05); }
+
+/* Categories */
+.cats-section { padding: 7rem 0; }
+.cats-section .container { padding-bottom: 3.5rem; }
+.cats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 280px 220px;
+  gap: 1.1rem;
+  padding: 0 4rem;
+}
+.cat-card {
+  position: relative; border-radius: var(--radius); overflow: hidden;
+  cursor: pointer; transition: transform 0.35s var(--ease);
+}
+.cat-card:hover { transform: scale(1.02); }
+.cat-card:first-child { grid-row: span 2; }
+.cat-card:nth-child(2) { grid-column: span 2; }
+.cat-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform 0.5s var(--ease); }
+.cat-card:hover .cat-bg { transform: scale(1.07); }
+.cat-overlay { position: absolute; inset: 0; background: linear-gradient(160deg, transparent 35%, rgba(9,9,14,0.82) 100%); }
+.cat-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 1.4rem; }
+.cat-tag { display: inline-block; background: rgba(201,149,74,0.9); color: var(--ink); font-size: 0.6rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.22rem 0.58rem; border-radius: 2px; margin-bottom: 0.4rem; }
+.cat-name { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; color: var(--cream); line-height: 1.2; }
+.cat-count { font-size: 0.72rem; color: rgba(244,239,230,0.55); margin-top: 0.25rem; }
+
+/* Featured */
+.featured-section { background: var(--ink); padding: 7rem 0; }
+.pkgs-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.4rem; margin-top: 3rem; }
+
+/* Why */
+.why-section { padding: 8rem 0; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; margin-top: 4rem; }
+.why-visual { position: relative; height: 480px; }
+.blob { position: absolute; inset: 0; border-radius: 40% 60% 60% 40%/50% 40% 60% 50%; background: linear-gradient(135deg, rgba(201,149,74,0.13), rgba(74,143,168,0.08)); animation: blob 9s ease-in-out infinite; }
+.blob2 { inset: 28px; border-radius: 60% 40% 40% 60%/40% 60% 40% 60%; background: linear-gradient(225deg, rgba(107,140,110,0.09), rgba(181,69,27,0.07)); animation-delay: -4.5s; }
+.why-quote-card { position: absolute; inset: 42px; border: 1px solid rgba(201,149,74,0.2); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2.2rem; text-align: center; background: linear-gradient(135deg, rgba(244,239,230,0.02), rgba(201,149,74,0.04)); }
+.why-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.5rem; line-height: 1.55; color: var(--text); margin-bottom: 1rem; }
+.why-attr { font-size: 0.72rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; }
+.fb { position: absolute; background: var(--ink); border: 1px solid rgba(201,149,74,0.3); border-radius: var(--radius); padding: 0.75rem 1.15rem; font-size: 0.78rem; color: var(--cream); white-space: nowrap; animation: float 4s ease-in-out infinite; }
+.fb strong { color: var(--gold); display: block; font-size: 1rem; font-family: 'Playfair Display', serif; }
+.fb1 { top: 10%; right: -18px; }
+.fb2 { bottom: 18%; left: -18px; animation-delay: -2s; }
+.features { display: flex; flex-direction: column; gap: 1.6rem; }
+.feat-item { display: flex; gap: 1.2rem; align-items: flex-start; padding: 1.4rem; border-radius: var(--radius); border: 1px solid transparent; transition: all 0.3s; }
+.feat-item:hover { background: rgba(201,149,74,0.04); border-color: rgba(201,149,74,0.2); }
+.feat-ico { width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, rgba(201,149,74,0.14), rgba(201,149,74,0.04)); border: 1px solid rgba(201,149,74,0.28); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+.feat-txt h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text); }
+.feat-txt p { font-size: 0.83rem; color: var(--muted); line-height: 1.65; }
+
+/* Testimonials */
+.testi-section { background: var(--warm); padding: 7rem 0; }
+.testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.4rem; margin-top: 3rem; }
+
+/* CTA */
+.cta-section { padding: 9rem 0; background: var(--ink); position: relative; overflow: hidden; text-align: center; }
+.cta-glow { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(ellipse, rgba(201,149,74,0.1) 0%, transparent 70%); pointer-events: none; }
+.cta-inner { position: relative; z-index: 2; }
+.cta-section .section-title { max-width: 560px; margin: 0 auto 1.4rem; }
+.cta-section p { color: rgba(244,239,230,0.48); max-width: 420px; margin: 0 auto 2.8rem; line-height: 1.72; }
+.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.cta-note { margin-top: 1.4rem; font-size: 0.75rem; color: rgba(244,239,230,0.28); }
+
+/* RESPONSIVE HOME */
+@media (max-width: 900px) {
+  .hero-content { grid-template-columns: 1fr; padding: 6rem 1.5rem 3.5rem; gap: 3rem; }
+  .hero-stats { grid-template-columns: 1fr 1fr; }
+  .search-section { padding: 0 1.5rem 4rem; }
+  .search-bar { grid-template-columns: 1fr; }
+  .sf { border-right: none; border-bottom: 1px solid rgba(201,149,74,0.12); }
+  .search-btn-go { margin-left: 0; width: 100%; margin-top: 0.5rem; }
+  .cats-grid { grid-template-columns: 1fr 1fr; grid-template-rows: unset; padding: 0 1.5rem; }
+  .cat-card:first-child { grid-row: unset; grid-column: span 2; height: 200px; }
+  .cat-card:nth-child(2) { grid-column: unset; }
+  .pkgs-grid { grid-template-columns: 1fr; padding: 0 1.5rem; }
+  .why-grid { grid-template-columns: 1fr; }
+  .why-visual { display: none; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .cats-section .container, .featured-section .container, .why-section .container, .testi-section .container, .cta-section .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo">Zoom<span>Fly</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="pages/packages.html">Packages</a></li>
+    <li><a href="pages/destinations.html">Destinations</a></li>
+    <li><a href="pages/about.html">About</a></li>
+    <li><a href="pages/blog.html">Blog</a></li>
+    <li><a href="pages/contact.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<nav class="nav-drawer">
+  <a href="index.html">Home</a>
+  <a href="pages/packages.html">Packages</a>
+  <a href="pages/destinations.html">Destinations</a>
+  <a href="pages/about.html">About</a>
+  <a href="pages/blog.html">Blog</a>
+  <a href="pages/contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-eyebrow fade-up delay-1">India's Premium Travel Co.</div>
+      <h1 class="fade-up delay-2">Journeys<em>Beyond</em>Ordinary</h1>
+      <p class="hero-sub fade-up delay-3">Curated travel experiences across India and the world — from Himalayan pilgrimages to Maldivian sunsets. Every journey, crafted with care.</p>
+      <div class="hero-actions fade-up delay-4">
+        <a href="pages/packages.html" class="btn btn-gold">Explore Packages →</a>
+        <a href="pages/about.html" class="btn btn-outline-light">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-stats fade-up delay-2">
+      <div class="stat-card feat">
+        <div class="stat-icon">🌏</div>
+        <div>
+          <div class="stat-num" data-count="8500" data-suffix="+">0</div>
+          <div class="stat-label">Happy Travellers Served</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="120" data-suffix="+">0</div>
+        <div class="stat-label">Destinations</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="8">0</div>
+        <div class="stat-label">Package Categories</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="4.9" data-suffix="★">0</div>
+        <div class="stat-label">Avg. Rating</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">Travel Support</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<section class="search-section">
+  <div class="search-wrap">
+    <form class="search-bar search-form">
+      <div class="sf">
+        <label>Package Type</label>
+        <select name="type">
+          <option value="all">All Packages</option>
+          <option value="devotional">Devotional</option>
+          <option value="honeymoon">Honeymoon</option>
+          <option value="adventure">Adventure</option>
+          <option value="luxury">Luxury Escapes</option>
+          <option value="international">International</option>
+          <option value="weekend">Weekend Getaways</option>
+          <option value="group">Group Trips</option>
+          <option value="domestic">Domestic</option>
+        </select>
+      </div>
+      <div class="sf">
+        <label>Destination</label>
+        <input type="text" name="destination" placeholder="Where to?" />
+      </div>
+      <div class="sf">
+        <label>Duration</label>
+        <select name="duration">
+          <option>Any Duration</option>
+          <option>1–3 Days</option>
+          <option>4–6 Days</option>
+          <option>7–10 Days</option>
+          <option>10+ Days</option>
+        </select>
+      </div>
+      <button type="submit" class="search-btn-go">→</button>
+    </form>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span class="marquee-item">✈ Devotional Tours <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏔 Adventure Treks <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💍 Honeymoon Packages <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🌊 International Escapes <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🎒 Weekend Getaways <span class="marquee-dot"></span></span>
+    <span class="marquee-item">👑 Luxury Travel <span class="marquee-dot"></span></span>
+    <span class="marquee-item">👨‍👩‍👧 Group Trips <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🇮🇳 Domestic Tours <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✈ Devotional Tours <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏔 Adventure Treks <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💍 Honeymoon Packages <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🌊 International Escapes <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🎒 Weekend Getaways <span class="marquee-dot"></span></span>
+    <span class="marquee-item">👑 Luxury Travel <span class="marquee-dot"></span></span>
+    <span class="marquee-item">👨‍👩‍👧 Group Trips <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🇮🇳 Domestic Tours <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="cats-section">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:3rem;">
+      <div>
+        <div class="eyebrow">Browse By Category</div>
+        <h2 class="section-title">Find Your <em>Perfect</em> Journey</h2>
+      </div>
+      <a href="pages/packages.html" class="btn-ghost-gold">All Categories →</a>
+    </div>
+  </div>
+  <div class="cats-grid">
+    <div class="cat-card"><div class="cat-bg bg-devo"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Popular</div><div class="cat-name">🛕 Devotional Tours</div><div class="cat-count">24 sacred packages</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-honey"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Romantic</div><div class="cat-name">💍 Honeymoon</div><div class="cat-count">18 romantic escapes</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-adv"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Thrilling</div><div class="cat-name">🏔 Adventure</div><div class="cat-count">15 wild experiences</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-lux"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Premium</div><div class="cat-name">👑 Luxury Escapes</div><div class="cat-count">12 elite packages</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-intl"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">International</div><div class="cat-name">🌏 Global Tours</div><div class="cat-count">30+ countries</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-wknd"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Quick</div><div class="cat-name">🎒 Weekend Getaways</div><div class="cat-count">22 short trips</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-grp"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Social</div><div class="cat-name">👨‍👩‍👧 Group Trips</div><div class="cat-count">10 group packages</div></div></div>
+    <div class="cat-card"><div class="cat-bg bg-dom"></div><div class="cat-overlay"></div><div class="cat-content"><div class="cat-tag">Domestic</div><div class="cat-name">🇮🇳 Across India</div><div class="cat-count">40+ destinations</div></div></div>
+  </div>
+</section>
+
+<!-- FEATURED PACKAGES -->
+<section class="featured-section">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;">
+      <div>
+        <div class="eyebrow" style="color:var(--gold-lt);">Handpicked For You</div>
+        <h2 class="section-title light">Featured <em>Packages</em></h2>
+      </div>
+      <a href="pages/packages.html" class="btn-ghost-gold">View All →</a>
+    </div>
+    <div class="pkgs-grid">
+      <div class="pkg-card">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-pkg1" style="display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:0.25">🏔</div><div class="pkg-badge">Best Seller</div><div class="pkg-rating">★ 4.9</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Uttarakhand</span><span>📅 7 Days</span><span>👥 2–15 pax</span></div>
+          <div class="pkg-name">Char Dham Yatra — Sacred Himalayan Circuit</div>
+          <div class="pkg-desc">Yamunotri · Gangotri · Kedarnath · Badrinath. A complete devotional journey through the four sacred abodes.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹28,999 <sub>/person</sub></div><a href="pages/packages.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-pkg2" style="display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:0.25">🌴</div><div class="pkg-badge">Honeymoon</div><div class="pkg-rating">★ 5.0</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Maldives</span><span>📅 5 Nights</span><span>👥 Couples</span></div>
+          <div class="pkg-name">Maldives Overwater Villa Romance</div>
+          <div class="pkg-desc">Private villa, sunset cruises, candlelit dinners on the beach. An unforgettable start to forever.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹89,999 <sub>/couple</sub></div><a href="pages/packages.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-thumb"><div class="pkg-thumb-bg bg-pkg3" style="display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:0.25">🏛</div><div class="pkg-badge">International</div><div class="pkg-rating">★ 4.8</div></div>
+        <div class="pkg-body">
+          <div class="pkg-meta"><span>📍 Europe</span><span>📅 12 Days</span><span>👥 Any Group</span></div>
+          <div class="pkg-name">Grand European: Paris · Zurich · Rome</div>
+          <div class="pkg-desc">3 iconic capitals, luxury coaches, 4-star hotels and guided city tours. The classic European dream, delivered.</div>
+          <div class="pkg-footer"><div class="pkg-price">₹1,45,999 <sub>/person</sub></div><a href="pages/packages.html" class="pkg-btn">Book Now</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ZOOMFLY -->
+<section class="why-section">
+  <div class="container">
+    <div>
+      <div class="eyebrow">Why Choose ZoomFly</div>
+      <h2 class="section-title">Travel <em>Smarter,</em><br>Not Harder</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="blob"></div>
+        <div class="blob blob2"></div>
+        <div class="why-quote-card">
+          <div style="font-size:2.8rem;margin-bottom:1rem;">✈️</div>
+          <div class="why-quote">"Every journey we plan is one we'd take ourselves. That's our promise."</div>
+          <div class="why-attr">— ZoomFly Travel Team</div>
+        </div>
+        <div class="fb fb1"><strong>8,500+</strong> Happy Travellers</div>
+        <div class="fb fb2"><strong>4.9 / 5</strong> Customer Rating</div>
+      </div>
+      <div class="features">
+        <div class="feat-item"><div class="feat-ico">🎯</div><div class="feat-txt"><h3>Curated, Not Copied</h3><p>Every itinerary is built from scratch. Our experts personally scout every property and route before recommending it.</p></div></div>
+        <div class="feat-item"><div class="feat-ico">💸</div><div class="feat-txt"><h3>Transparent Pricing</h3><p>No hidden charges, no surprise costs. What you see is what you pay. Your budget deserves total respect.</p></div></div>
+        <div class="feat-item"><div class="feat-ico">📞</div><div class="feat-txt"><h3>24/7 On-Trip Support</h3><p>A real human answers your call — day or night, wherever you are in the world. You're never stranded.</p></div></div>
+        <div class="feat-item"><div class="feat-ico">🔄</div><div class="feat-txt"><h3>Flexible Cancellations</h3><p>Plans change. Our fair refund and reschedule policies mean you can book with confidence, not anxiety.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:0;">
+      <div>
+        <div class="eyebrow">Traveller Stories</div>
+        <h2 class="section-title">Real People, <em>Real Journeys</em></h2>
+      </div>
+      <a href="pages/reviews.html" class="btn-ghost-gold">All Reviews →</a>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">The Char Dham package was beyond our expectations. Every detail — hotels, transfers, meals — was perfectly arranged. We could focus entirely on the spiritual experience.</div><div class="testi-author"><div class="author-av">RK</div><div class="author-info"><strong>Ramesh Kulkarni</strong><span>Char Dham Yatra · Pune</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">Our honeymoon in the Maldives was magical. ZoomFly handled every tiny detail — the overwater villa, the beach dinner, even the sunset cruise. Absolutely flawless.</div><div class="testi-author"><div class="author-av">PS</div><div class="author-info"><strong>Priya & Sahil</strong><span>Maldives Honeymoon · Delhi</span></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><div class="testi-text">Booked the Europe trip for our family of 6. The team was so responsive and the itinerary was detailed and fun for both kids and adults. Already planning Southeast Asia!</div><div class="testi-author"><div class="author-av">AM</div><div class="author-info"><strong>Anita Mehta</strong><span>Europe Tour · Mumbai</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <div class="cta-inner">
+      <div class="eyebrow" style="justify-content:center;color:var(--gold-lt);">Ready to Travel?</div>
+      <h2 class="section-title light" style="margin-bottom:1.2rem;">Your Dream Vacation<br><em>Starts Here</em></h2>
+      <p>Talk to a ZoomFly travel expert today. We'll build a personalised itinerary that fits your dates, budget and dreams — completely free.</p>
+      <div class="cta-actions">
+        <a href="tel:+919999999999" class="btn btn-gold">📞 Call Us Now</a>
+        <a href="pages/contact.html" class="btn btn-outline-light">Get Custom Quote</a>
+      </div>
+      <div class="cta-note">No commitment. No spam. Just great travel planning.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Zoom<span>Fly</span></a>
+      <p>A dedicated travel company crafting meaningful journeys across India and the world — with heart, honesty and exceptional service.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">📘</a>
+        <a href="#" class="social-btn">📸</a>
+        <a href="#" class="social-btn">🐦</a>
+        <a href="#" class="social-btn">💬</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Packages</h4>
+      <ul>
+        <li><a href="pages/packages.html?type=devotional">Devotional Tours</a></li>
+        <li><a href="pages/packages.html?type=honeymoon">Honeymoon</a></li>
+        <li><a href="pages/packages.html?type=adventure">Adventure</a></li>
+        <li><a href="pages/packages.html?type=luxury">Luxury Escapes</a></li>
+        <li><a href="pages/packages.html?type=weekend">Weekend Getaways</a></li>
+        <li><a href="pages/packages.html?type=group">Group Trips</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="pages/about.html">About Us</a></li>
+        <li><a href="pages/blog.html">Blog</a></li>
+        <li><a href="pages/reviews.html">Reviews</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Policies</h4>
+      <ul>
+        <li><a href="pages/terms.html">Terms & Conditions</a></li>
+        <li><a href="pages/refund.html">Refund & Cancellation</a></li>
+        <li><a href="pages/privacy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ZoomFly. All rights reserved.</span>
+    <span>Made with ❤️ for travellers everywhere</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
